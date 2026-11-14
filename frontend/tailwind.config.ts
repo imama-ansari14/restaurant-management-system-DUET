@@ -1,7 +1,10 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
-  content: ["./app/**/*.{js,ts,jsx,tsx,mdx}", "./components/**/*.{js,ts,jsx,tsx,mdx}"],
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
   theme: {
     extend: {
       colors: {
@@ -9,14 +12,14 @@ const config: Config = {
         cream: "#f8f5ef",
         wine: "#572b35",
         gold: "#bd965d",
-        sage: "#68745d"
+        sage: "#68745d",
       },
       boxShadow: {
-        soft: "0 18px 60px rgba(43, 32, 24, .08)"
-      }
-    }
+        soft: "0 18px 60px rgba(43, 32, 24, .08)",
+      },
+    },
   },
-  plugins: []
+  plugins: [],
 };
 
 export default config;
