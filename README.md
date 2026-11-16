@@ -1,13 +1,4 @@
-# 🍽️ Maison — Restaurant Management System
-
-<p align="center">
-  <a href="https://restaurant-management-system-duet.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_LIVE_PREVIEW-Visit_Maison-572b35?style=for-the-badge" alt="Live Preview" />
-  </a>
-  <a href="https://github.com/imama-ansari14/restaurant-management-system-DUET">
-    <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" alt="GitHub Repository" />
-  </a>
-</p>
+#  Maison Restaurant Management System
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js" />
@@ -53,7 +44,7 @@ The project demonstrates frontend development, backend API integration, and core
 | Crow         | C++ web framework and REST API |
 | CMake        | Backend build system           |
 | Vercel       | Frontend deployment            |
-| Docker       | Backend containerization       |
+| Snapdeploy       | Backend deployment       |
 
 ## 🏗️ Project Architecture
 
@@ -90,20 +81,20 @@ The C++ backend exposes REST API endpoints for menu management and order process
 | GET    | `/api/receipts/:id`                | Retrieve a generated receipt |
 
 
-## 🚀 Deployment
+##  Deployment
 
 - **Frontend:** Deployed using Vercel.
 - **Backend:** Built as a Docker container on Snapdeploy.
 - **API Connection:** The frontend uses `NEXT_PUBLIC_API_URL` to communicate with the deployed backend.
 
-## ⚠️ Project Limitations
+##  Project Limitations
 
 - Orders and receipts are stored in memory, not in a permanent database.
 - No user authentication or role management.
 - No online payment integration.
 - Data may be lost when the backend restarts.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Database integration for persistent storage.
 - Admin dashboard for menu and order management.
@@ -112,9 +103,9 @@ The C++ backend exposes REST API endpoints for menu management and order process
 - Order status tracking.
 - Inventory management.
 
-## 👥 Team
+## 👥 Group Presentation Project
 
-Developed as a **Programming Fundamentals Group Project** at Dawood University of Engineering and Technology (DUET).
+Developed for **Programming Fundamentals Group Presentation** at Dawood University of Engineering and Technology (DUET) in forst semester.
 
 ## 📌 Project Links
 
@@ -123,6 +114,19 @@ Developed as a **Programming Fundamentals Group Project** at Dawood University o
 
 ---
 
-<p align="center">
-  Made with ❤️ by the Maison Development Team
-</p>
+## 👩‍💻 Developer
+
+**Imama Ansari**  
+MERN Stack Web Developer and Designer
+
+🔗 Instagram: https://instagram.com/webbyimama
+
+🔗 LinkedIn: https://www.linkedin.com/in/imama-ansari-5a604b337
+
+---
+
+<h1 align="center">⭐️ Thank you for visiting My Projects! </h1>
+  
+<p align="center">i hope you like My Projects </p> 
+<p align="center">If you find it useful or inspiring, feel free to ⭐️ the repository and share your feedback.  </p>
+
